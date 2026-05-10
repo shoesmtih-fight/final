@@ -1,0 +1,9 @@
+{
+  "output_size": 480,
+  "vid_source": "0",
+  "vid_gap": 30,
+  "conf_thres": 0.75,
+  "iou_thres": 0.45,
+  "track_mode": "不开启追踪",
+  "model_path_pt": "runs\\yolov8n_pretrained\\baseline1\\weights\\best.pt"
+}
